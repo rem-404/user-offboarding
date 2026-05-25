@@ -1,5 +1,5 @@
 # AD User Termination Script
-
+*This script is for a lab environment and meant for learning purposes only*
 
 ## What does it do
 Reads a CSV file of terminated users and does the following for each one:
